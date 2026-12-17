@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 112" role="img" aria-labelledby="t d">
+<title id="t">Bob Esponja Lava Rápido</title><desc id="d">Logotipo ilustrado original com letras arredondadas, bolhas e ondas.</desc>
+<defs><linearGradient id="sea" x2="0" y2="1"><stop stop-color="#21d4dc"/><stop offset="1" stop-color="#0785ad"/></linearGradient><filter id="s" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="2" flood-color="#06344c" flood-opacity=".35"/></filter></defs>
+<g filter="url(#s)" stroke="#073b55" stroke-width="5" stroke-linejoin="round">
+<path d="M24 28 Q40 7 61 24 Q82 4 102 24 Q122 5 140 27 Q162 10 181 28 Q202 9 220 28 Q245 12 260 33 L270 76 Q250 96 225 82 Q202 102 180 83 Q156 102 135 83 Q111 101 91 82 Q66 100 46 81 Q24 91 17 70Z" fill="url(#sea)"/>
+<text x="145" y="48" text-anchor="middle" font-family="Trebuchet MS,Arial,sans-serif" font-size="24" font-weight="1000" fill="#ffe64d" stroke="#073b55" stroke-width="3">BOB ESPONJA</text>
+<path d="M54 58 Q145 49 238 58 L231 81 Q145 91 61 80Z" fill="#fff5d9"/>
+<text x="145" y="76" text-anchor="middle" font-family="Trebuchet MS,Arial,sans-serif" font-size="15" font-weight="1000" fill="#087b9c" stroke="none" letter-spacing="2">LAVA RÁPIDO</text>
+</g>
+<g fill="none" stroke="#0e94b4" stroke-width="4" opacity=".9"><circle cx="293" cy="27" r="10"/><circle cx="318" cy="15" r="5"/><circle cx="330" cy="39" r="7"/><path d="M282 92q20-15 40 0t34 0"/></g>
+<path d="M18 99q18-8 36 0t36 0t36 0" fill="none" stroke="#f3b94c" stroke-width="5" stroke-linecap="round"/>
+</svg>
